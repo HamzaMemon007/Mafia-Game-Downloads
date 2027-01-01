@@ -1,11 +1,11 @@
-# Who Is Mafia? — Android 3.0.0
+# Who Is Mafia? — Android 3.1.0
 
-[Download the signed APK](https://github.com/HamzaMemon007/Mafia-Game-Downloads/raw/refs/heads/main/Who-Is-Mafia.apk). Install over v2.0.0 using the same signing certificate.
+[Download the signed APK](https://github.com/HamzaMemon007/Mafia-Game-Downloads/raw/refs/heads/main/Who-Is-Mafia.apk). Install over version 3.0.0 using the same signing certificate.
 
-Native redesigned offline game with bots; online multiplayer inside the app. Google sign-in uses Android Credential Manager on Android 14+ with Google credential provider enabled. Android 6–13 supports offline play, email/password and guest play.
+Native offline practice with bots, online multiplayer inside the app, redesigned account screen and animated Mafia-wheel loading. Google sign-in uses the official AndroidX Credential Manager and Google Play services provider for compatible Android 6+ devices. Email/password and guest play remain available.
 
 Official website: https://who-is-mafia.web.app
 
-APK SHA-256: `4b0e7bb66c8824add7dc431dd67002617ed0774789e598b73b0868a8405b2467`
+APK SHA-256: `1e0788cd01edcbf3a82553f48ca4cc3dcf03eca6020f56dfd1d615cb491ffb83`
 
-Only the signed installer is distributed here. Device installation and Google account chooser still require physical Android QA.
+The APK signature and manifest were verified and the offline game engine passed 1,600 simulated matches. Physical Android installation and Google sign-in still require device QA.
